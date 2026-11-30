@@ -184,6 +184,7 @@
           builtin_ids = [
             "gtk3"
             "gtk4"
+            "qt"
             "umbriel"
             "luciole"
           ];
