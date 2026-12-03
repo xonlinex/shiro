@@ -10,6 +10,7 @@
       lang = {
         nix.enable = true;
         java.enable = true;
+        python.enable = true;
       };
     };
 
@@ -24,6 +25,9 @@
 
       # Xml
       lemminx
+      # Python
+      pyright
+      ruff
     ];
 
     config = {
@@ -189,6 +193,27 @@
             "LazyVim/LazyVim",
             opts = {
               colorscheme = "tokyonight",
+            },
+          },
+        }
+      '';
+      nix-lsp = ''
+        return {
+          "neovim/nvim-lspconfig",
+          opts = {
+            servers = {
+              nil_ls = {
+                settings = {
+                  ["nil"] = {
+                    nix = {
+                      flake = {
+                        autoArchive = true,
+                        autoEvalInputs = true,
+                      },
+                    },
+                  },
+                },
+              },
             },
           },
         }
