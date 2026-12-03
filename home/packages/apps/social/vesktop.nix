@@ -1,3 +1,4 @@
+{ config, ... }:
 {
   programs.vesktop = {
     enable = true;
@@ -28,4 +29,5 @@
       '';
     };
   };
+  home.file."${config.xdg.configHome}/vesktop/settings.json".force = true;
 }
