@@ -41,7 +41,8 @@
       "Shift+WHEEL_DOWN" = "add volume -5";
 
       # Pause
-      "MBTN_MID" = "cycle pause";
+      # "MBTN_LEFT" = "cycle pause";
+      # "MBTN_LEFT_DBL" = "cycle fullscreen";
 
       # Anime4k (low-end)
       "CTRL+0" = ''no-osd change-list glsl-shaders clr ""; show-text "GLSL shaders cleared"'';

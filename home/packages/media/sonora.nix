@@ -13,11 +13,17 @@
       appearance = {
         theme = "noctalia";
         adaptive_theme = false;
-        rounding = "round"; # square, round
+        ambient = true;
+        player_bar_island = "fits";
+        rounding = "subtle";
         visualizer_style = "wave";
-        transparent = true;
-        font_size = 15.0;
+        transparent = false;
         transparency = 0.1;
+        visualizer_screens = {
+          cover = true;
+          lyrics = true;
+          queue = true;
+        };
       };
     };
   };
