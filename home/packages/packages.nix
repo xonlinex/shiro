@@ -14,6 +14,7 @@
     wl-clip-persist
     cliphist
     libnotify
+    p7zip
 
     # Software for Programming
     dbeaver-bin

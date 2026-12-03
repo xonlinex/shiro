@@ -1,11 +1,16 @@
+{ config, pkgs, ... }:
 {
   qt = {
     enable = true;
-    platformTheme.name = "qt6ct";
+    platformTheme.name = "qtct";
   };
+
+  home.packages = [ pkgs.qt6Packages.qt6ct ];
 
   xdg.configFile."qt6ct/qt6ct.conf".text = ''
     [Appearance]
+    color_scheme_path=${config.home.homeDirectory}/.config/qt6ct/colors/noctalia.conf
+    custom_palette=true
     style=Fusion
 
     [Fonts]
