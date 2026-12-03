@@ -36,15 +36,6 @@
   # Select internationalisation properties.
   i18n.defaultLocale = "en_US.UTF-8";
 
-  # Configure keymap in X11
-  services.xserver.xkb = {
-    layout = "us";
-    variant = "";
-  };
-
-  # usb
-  services.gvfs.enable = true;
-
   # WARNING: verify user
   users.users.xonlinex = {
     isNormalUser = true;
@@ -69,23 +60,32 @@
     trusted-public-keys = [ "devenv.cachix.org-1:w1cLUi8dv3hnoSPGAuibQv+f9TZLr6cv/Hm9XgU50cw=" ];
   };
 
-  programs.umbriel.enable = true;
-  programs.fish.enable = true;
-  programs.dconf.enable = true;
+  programs = {
+    umbriel.enable = true;
+    fish.enable = true;
+    dconf.enable = true;
+  };
+
+  services = {
+    gvfs.enable = true;
+    power-profiles-daemon.enable = true;
+    pipewire = {
+      enable = true;
+      alsa.enable = true;
+      pulse.enable = true;
+    };
+    xserver.xkb = {
+      layout = "us";
+      variant = "";
+    };
+  };
 
   virtualisation.docker.enable = true;
-
-  services.pipewire = {
-    enable = true;
-    alsa.enable = true;
-    pulse.enable = true;
-  };
 
   hardware.bluetooth = {
     enable = true;
     powerOnBoot = false;
   };
 
-  services.power-profiles-daemon.enable = true;
   system.stateVersion = "26.05";
 }

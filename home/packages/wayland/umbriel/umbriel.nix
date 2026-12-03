@@ -23,7 +23,6 @@
       colors = {
         backdrop = "#000000";
         border = {
-
           # focused = "#F7DCDE39";
           # unfocused = "#A58A8D30";
         };
@@ -71,12 +70,10 @@
           repeat_rate = 30;
           repeat_delay = 200;
         };
-
         mouse = {
           accel_profile = "flat";
           sensitivity = 0.0;
         };
-
         cursor = {
           theme = "macOS";
           size = 24;
@@ -84,7 +81,6 @@
           hide_when_typing = true;
           hide_timeout_ms = 5000;
         };
-
         drag_edge_scroll = {
           enabled = true;
           trigger_zone = 30;
@@ -266,6 +262,20 @@
           match.app_id = "org.gnome.Decibels";
           default_floating = true;
         }
+        {
+          match = {
+            app_id = "^vesktop$";
+            title = "Discord";
+          };
+          default_maximize = true;
+        }
+        # {
+        #   match = {
+        #     app_id = "zen-beta";
+        #     title = "Settings";
+        #   };
+        #   default_floating = true;
+        # }
       ];
 
       layer_rule = [
