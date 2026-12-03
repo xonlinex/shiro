@@ -248,7 +248,7 @@
           # capsule_radius = vars.rounding;
           # scale = 1.0;
           color = "primary";
-          glyph = "virus";
+          glyph = "rocket";
         };
         media = {
           # art_size = 35;
@@ -258,6 +258,7 @@
           hide_when_no_media = true;
           rotate_album_art = true;
           max_length = 200;
+          show_progress = true;
           title_scroll = "always";
           actions = {
             scroll_up = "media previous";
