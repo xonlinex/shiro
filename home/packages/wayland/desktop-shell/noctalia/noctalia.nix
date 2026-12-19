@@ -24,6 +24,7 @@
           "bar-left"
         ];
         bar-bottom = {
+          background_opacity = vars.opacity;
           center = [ ];
           enabled = true;
           end = [ ];
@@ -41,6 +42,7 @@
         };
 
         bar-left = {
+          background_opacity = vars.opacity;
           center = [ ];
           enabled = true;
           end = [ ];
@@ -57,6 +59,7 @@
         };
 
         bar-right = {
+          background_opacity = vars.opacity;
           center = [ ];
           enabled = true;
           end = [ ];
@@ -75,7 +78,7 @@
         default = {
           font_family = "SF Pro Display";
           font_weight = 400;
-          background_opacity = 1.0;
+          background_opacity = vars.opacity;
           capsule = true;
           capsule_fill = "primary";
           capsule_opacity = vars.capsule-opacity;
@@ -200,7 +203,7 @@
       shell = {
         app_icon_color = "secondary";
         avatar_path = vars.pfp;
-        corner_radius_scale = 0.5; # square border
+        # corner_radius_scale = 0.5;
         font_family = "SF Pro Display";
         show_close_buttons = true;
 
@@ -218,7 +221,7 @@
           session_placement = "attached"; # floating, attached
           session_position = "top_center";
           transparency_mode = "soft"; # glass, solid, soft
-          wallpaper_placement = "floating";
+          wallpaper_placement = "attached";
           wallpaper_position = "bottom_center";
         };
         screen_corners = {
@@ -344,12 +347,12 @@
           scale = 1.0;
         };
         workspaces = {
-          active_pill_size = 2.5;
-          # capsule = true;
-          # capsule_padding = 12;
-          # empty_color = "secondary";
-          # pill_scale = 0.6;
-          show_labels = true;
+          active_pill_size = 3.0;
+          capsule = true;
+          capsule_padding = 12;
+          empty_color = "secondary";
+          pill_scale = 0.6;
+          show_labels = false;
           style = "regular"; # regular, minimal
         };
       };
