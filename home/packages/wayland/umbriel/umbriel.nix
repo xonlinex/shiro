@@ -38,14 +38,9 @@
           enabled = true;
           client_requests = false;
           optimized = false;
-          passes = 4;
-          noise = 0.04;
+          passes = 3;
+          noise = 0.03;
           saturation = 1.0;
-          # enabled = true;
-          # optimized = false;
-          # passes = 4;
-          # noise = 0.04;
-          # saturation = 1.0;
         };
         shadow = {
           enabled = false;
@@ -289,9 +284,25 @@
         {
           match = {
             app_id = "zen-beta";
-            title = "Settings";
+            title = "^Settings$";
           };
           default_floating = true;
+        }
+        {
+          match = {
+            app_id = "zen-beta";
+            title = "Little Zen$";
+          };
+          default_floating = true;
+          default_floating_size = {
+            width = 0.5;
+            height = 0.7;
+          };
+          default_position = {
+            x = 0;
+            y = 0;
+            anchor = "center";
+          };
         }
       ];
 
