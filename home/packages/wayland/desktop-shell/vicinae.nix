@@ -34,12 +34,12 @@
       };
 
       launcher_window = {
-        rounding = 10;
+        rounding = 5;
         opacity = 0.9;
 
         client_side_decorations = {
           enabled = true;
-          border_width = 2;
+          border_width = 1;
         };
       };
     };
