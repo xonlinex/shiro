@@ -12,7 +12,7 @@ in
   fonts = {
     packages = with pkgs; [
       apple-fonts
-      major-mono-display
+      inter
 
       # nerdfonts
       nerd-fonts.symbols-only
