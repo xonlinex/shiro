@@ -39,6 +39,10 @@
         ambient = true;
         rounding = "subtle";
       };
+
+      discord = {
+        presence = true;
+      };
     };
   };
 }
