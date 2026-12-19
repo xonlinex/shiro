@@ -35,7 +35,7 @@
 
       launcher_window = {
         rounding = 10;
-        opacity = 0.7;
+        opacity = 0.9;
 
         client_side_decorations = {
           enabled = true;

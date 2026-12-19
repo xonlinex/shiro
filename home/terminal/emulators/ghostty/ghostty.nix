@@ -7,14 +7,15 @@
     enableFishIntegration = true;
 
     settings = {
-      font-family = "ZedMono Nerd Font";
+      font-family = "ZedMono NF";
       # font-style = "Medium";
       # adjust-cell-height = "20%";
+      # adjust-cursor-height = "20%";
       font-size = "17";
 
       # Window
-      window-padding-x = "15";
-      window-padding-y = "15";
+      window-padding-x = "20";
+      window-padding-y = "20";
       background-opacity = "0.9";
 
       # UI

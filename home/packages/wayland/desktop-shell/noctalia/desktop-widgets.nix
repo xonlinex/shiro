@@ -2,7 +2,7 @@
 
 {
   programs.noctalia.settings.desktop_widgets = {
-    enabled = true;
+    enabled = false;
     schema_version = 2;
     widget_order = [
       "desktop-widget-0000000000000001"

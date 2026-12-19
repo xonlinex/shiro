@@ -17,6 +17,7 @@ in
       # nerdfonts
       nerd-fonts.symbols-only
       nerd-fonts.zed-mono
+      nerd-fonts.jetbrains-mono
 
       # normal fonts
       noto-fonts

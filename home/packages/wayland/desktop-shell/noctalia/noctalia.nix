@@ -13,16 +13,69 @@
     settings = {
 
       audio = {
-        enable_sounds = false; # FIX: audio_visualizer conflict
+        enable_sounds = true; # FIX: audio_visualizer conflict
       };
 
       bar = {
-        order = [ "default" ];
+        order = [
+          "default"
+          "bar-bottom"
+          "bar-right"
+          "bar-left"
+        ];
+        bar-bottom = {
+          center = [ ];
+          enabled = true;
+          end = [ ];
+          margin_ends = 0;
+          position = "bottom";
+          radius_bottom_left = 0;
+          radius_bottom_right = 0;
+          start = [ ];
+          thickness = 12;
+          shadow = vars.shadow-status;
+          dead_zone.actions = {
+            left = "dock-toggle";
+            right = "none";
+          };
+        };
+
+        bar-left = {
+          center = [ ];
+          enabled = true;
+          end = [ ];
+          margin_ends = 0;
+          position = "left";
+          radius_bottom_left = 0;
+          radius_top_left = 0;
+          start = [ ];
+          thickness = 12;
+          shadow = vars.shadow-status;
+          dead_zone.actions = {
+            right = "none";
+          };
+        };
+
+        bar-right = {
+          center = [ ];
+          enabled = true;
+          end = [ ];
+          margin_ends = 0;
+          position = "right";
+          radius_bottom_right = 0;
+          radius_top_right = 0;
+          start = [ ];
+          thickness = 12;
+          shadow = vars.shadow-status;
+          dead_zone.actions = {
+            right = "none";
+          };
+        };
 
         default = {
           font_family = "SF Pro Display";
           font_weight = 400;
-          background_opacity = vars.opacity;
+          background_opacity = 1.0;
           capsule = true;
           capsule_fill = "primary";
           capsule_opacity = vars.capsule-opacity;
@@ -30,11 +83,13 @@
           capsule_radius = vars.rounding;
           capsule_thickness = 0.7;
           thickness = 50;
-          margin_edge = 10;
-          margin_ends = 200;
-          padding = 10.0;
+          margin_edge = 0;
+          margin_ends = 0;
+          padding = 15.0;
           position = "top";
           radius = vars.rounding;
+          radius_top_left = 0;
+          radius_top_right = 0;
           shadow = vars.shadow-status;
           widget_spacing = 5.0;
           start = [
@@ -83,6 +138,9 @@
               radius = vars.rounding;
             }
           ];
+          dead_zone.actions = {
+            right = "none";
+          };
         };
       };
 
@@ -142,7 +200,7 @@
       shell = {
         app_icon_color = "secondary";
         avatar_path = vars.pfp;
-        # corner_radius_scale = 0.0; # square border
+        corner_radius_scale = 0.5; # square border
         font_family = "SF Pro Display";
         show_close_buttons = true;
 
@@ -255,11 +313,12 @@
           # scale = 1.5;
           # capsule = true;
           # capsule_padding = 4;
+          circular_album_art = true;
           hide_when_no_media = true;
           rotate_album_art = true;
           max_length = 200;
-          show_progress = true;
-          title_scroll = "always";
+          show_progress = false;
+          title_scroll = "while_playing";
           actions = {
             scroll_up = "media previous";
             scroll_down = "media next";

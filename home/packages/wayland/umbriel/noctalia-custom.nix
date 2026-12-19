@@ -14,6 +14,12 @@
       # Launcher
       "Alt+Space" = "spawn noctalia msg panel-toggle launcher";
 
+      # Color Picker
+      "Mod+Shift+P" = {
+        action = "spawn noctalia msg color-pick";
+        repeat = false;
+      };
+
       # Multimedia
       "F7" = {
         action = "spawn noctalia msg media previous";
@@ -65,10 +71,10 @@
         match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$";
         blur_optimized = false;
       }
-      {
-        match.namespace = "^noctalia-panel$";
-        dim_behind = 0.2;
-      }
+      # {
+      #   match.namespace = "^noctalia-panel$";
+      #   dim_behind = 0.2;
+      # }
     ];
 
     # Rules

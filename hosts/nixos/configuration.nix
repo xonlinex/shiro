@@ -67,6 +67,10 @@
   };
 
   services = {
+    # For mouse (https://openmouse.app/)
+    # udev.extraRules = ''
+    #   KERNEL=="hidraw*", ATTRS{name}=="*SINOWEALTH*", MODE:="0666"
+    # '';
     gvfs.enable = true;
     power-profiles-daemon.enable = true;
     pipewire = {

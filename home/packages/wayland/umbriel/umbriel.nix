@@ -23,23 +23,29 @@
       colors = {
         backdrop = "#000000";
         border = {
-          # focused = "#F7DCDE39";
-          # unfocused = "#A58A8D30";
+          focused = "#F7DCDE39";
+          unfocused = "#A58A8D30";
         };
       };
 
       appearance = {
         prefer_no_csd = true;
-        border_width = 2;
+        border_width = 1;
         outer_border_width = 0;
-        corner_radius = 10;
+        corner_radius = 5;
 
         blur = {
           enabled = true;
+          client_requests = false;
           optimized = false;
           passes = 4;
           noise = 0.04;
           saturation = 1.0;
+          # enabled = true;
+          # optimized = false;
+          # passes = 4;
+          # noise = 0.04;
+          # saturation = 1.0;
         };
         shadow = {
           enabled = false;
@@ -73,6 +79,12 @@
         mouse = {
           accel_profile = "flat";
           sensitivity = 0.0;
+        };
+        focus = {
+          follows_mouse = "sloppy";
+          follows_mouse_max_scroll = 0.5;
+          hover_raises = true;
+          hover_raise_delay_ms = 0;
         };
         cursor = {
           theme = "macOS";
@@ -192,25 +204,25 @@
         };
 
         # Workspaces
-        "Mod+1" = "workspace-switch 1";
-        "Mod+2" = "workspace-switch 2";
-        "Mod+3" = "workspace-switch 3";
-        "Mod+4" = "workspace-switch 4";
-        "Mod+5" = "workspace-switch 5";
-        "Mod+6" = "workspace-switch 6";
-        "Mod+7" = "workspace-switch 7";
-        "Mod+8" = "workspace-switch 8";
-        "Mod+9" = "workspace-switch 9";
+        "Mod+1" = "workspace-switch --index 1";
+        "Mod+2" = "workspace-switch --index 2";
+        "Mod+3" = "workspace-switch --index 3";
+        "Mod+4" = "workspace-switch --index 4";
+        "Mod+5" = "workspace-switch --index 5";
+        "Mod+6" = "workspace-switch --index 6";
+        "Mod+7" = "workspace-switch --index 7";
+        "Mod+8" = "workspace-switch --index 8";
+        "Mod+9" = "workspace-switch --index 9";
 
-        "Mod+Shift+1" = "window-move-to-workspace 1";
-        "Mod+Shift+2" = "window-move-to-workspace 2";
-        "Mod+Shift+3" = "window-move-to-workspace 3";
-        "Mod+Shift+4" = "window-move-to-workspace 4";
-        "Mod+Shift+5" = "window-move-to-workspace 5";
-        "Mod+Shift+6" = "window-move-to-workspace 6";
-        "Mod+Shift+7" = "window-move-to-workspace 7";
-        "Mod+Shift+8" = "window-move-to-workspace 8";
-        "Mod+Shift+9" = "window-move-to-workspace 9";
+        "Mod+Shift+1" = "window-move-to-workspace --index 1";
+        "Mod+Shift+2" = "window-move-to-workspace --index 2";
+        "Mod+Shift+3" = "window-move-to-workspace --index 3";
+        "Mod+Shift+4" = "window-move-to-workspace --index 4";
+        "Mod+Shift+5" = "window-move-to-workspace --index 5";
+        "Mod+Shift+6" = "window-move-to-workspace --index 6";
+        "Mod+Shift+7" = "window-move-to-workspace --index 7";
+        "Mod+Shift+8" = "window-move-to-workspace --index 8";
+        "Mod+Shift+9" = "window-move-to-workspace --index 9";
       };
 
       # LAYOUT
@@ -221,7 +233,7 @@
           0.5
           0.667
         ];
-        gap = 10;
+        gap = 5;
 
         scrolling = {
           default_extent_fraction = 0.5;
@@ -269,19 +281,24 @@
           };
           default_maximize = true;
         }
-        # {
-        #   match = {
-        #     app_id = "zen-beta";
-        #     title = "Settings";
-        #   };
-        #   default_floating = true;
-        # }
+        {
+          match.app_id = "^(zen-beta|zen)$";
+          blur = true;
+          blur_ignore_alpha = 0.0;
+        }
+        {
+          match = {
+            app_id = "zen-beta";
+            title = "Settings";
+          };
+          default_floating = true;
+        }
       ];
 
       layer_rule = [
         {
           match.namespace = "^vicinae$";
-          dim_behind = 0.2;
+          # dim_behind = 0.2;
           blur = true;
           # blur_popups = true;
           blur_ignore_alpha = 0.1;

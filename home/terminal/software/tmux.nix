@@ -5,6 +5,10 @@ let
   main = "#bb9af7";
   muted = "#414868";
 
+  # Ember
+  # main = "#e08060";
+  # muted = "#73665b";
+
   floatTerm = pkgs.writeShellScript "tmux-float" ''
     session="$1"
     dir="$2"
@@ -58,7 +62,7 @@ in
       set -g status-right-length 100
       set -g status-style "bg=default,fg=${muted}"
       set -g status-left "#[bg=${main},fg=black]  #[bg=${main},fg=black]#S #[fg=${main},bg=default] "
-      set -g status-right "#[bg=#{?client_prefix,default,default},fg=#{?client_prefix,${main},blue}]#[bg=#{?client_prefix,${main},blue},fg=black] #(whoami)@#(uname -n) "
+      set -g status-right "#[bg=#{?client_prefix,default,default},fg=#{?client_prefix,${main},${muted}}]#[bg=#{?client_prefix,${main},${muted}},fg=black] #(whoami)@#(uname -n) "
 
       set -g window-status-separator "#[fg=${muted}]  "
       set -g window-status-format "#[fg=${muted}]#W#{?window_end_flag, ,}"

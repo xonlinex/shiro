@@ -53,31 +53,23 @@ in
   # Rounded Corners
   home.file.".config/zen/${username}/chrome/userChrome.css".text = ''
     :root {
-      --zen-border-radius: 10px !important;
-    }
-
-    #browser, #appcontent {
-      border-radius: 10px !important;
-      overflow: hidden !important;
+      --zen-border-radius: 5px !important;
     }
   '';
-  # Disable Rounded Corners
+  # Rounded Corners
   # home.file.".config/zen/${username}/chrome/userChrome.css".text = ''
-  #   @import "${config.home.homeDirectory}/.cache/noctalia/zen-browser/zen-userChrome.css";
-  #
-  #   *,
-  #   *::before,
-  #   *::after {
-  #     border-radius: 0 !important;
+  #    # *,
+  #    # *::before,
+  #    # *::after {
+  #    #   border-radius: 0px !important;
+  #    # }
+  #   :root {
+  #     --zen-border-radius: 5px !important;
   #   }
   #
-  #   :root {
-  #     --zen-border-radius: 0px !important;
-  #     --border-radius-small: 0px !important;
-  #     --border-radius-medium: 0px !important;
-  #     --border-radius-large: 0px !important;
-  #     --toolbarbutton-border-radius: 0px !important;
-  #     --arrowpanel-border-radius: 0px !important;
+  #   #browser, #appcontent {
+  #     border-radius: 0px !important;
+  #     overflow: hidden !important;
   #   }
   # '';
 
