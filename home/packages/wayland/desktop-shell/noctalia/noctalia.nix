@@ -88,6 +88,11 @@ let
       panel = {
         control_center_placement = "attached";
         control_center_position = "auto";
+        wallpaper_placement = "floating";
+        wallpaper_position = "top_center";
+        launcher_placement = "floating";
+        launcher_position = "center";
+        session_position = "top_center";
         open_near_click_control_center = true;
         shadow = vars.shadow-status;
         transparency_mode = "soft"; # glass, solid, soft
@@ -141,18 +146,6 @@ let
     };
 
     widget = {
-      active_window = {
-        display = "text_only";
-        max_length = 300;
-        min_length = 0;
-      };
-      audio_visualizer = {
-        bands = 3;
-        color_2 = "secondary";
-        interactive = false;
-        mirrored = true;
-        width = 20;
-      };
       clock = {
         capsule = true;
         format = "{:%I:%M %p} - {:%a %d %b}";
