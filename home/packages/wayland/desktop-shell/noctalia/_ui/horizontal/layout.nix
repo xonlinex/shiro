@@ -137,4 +137,32 @@
       };
     };
   };
+
+  widget = {
+    active_window = {
+      display = "text_only";
+      max_length = 300;
+      min_length = 0;
+    };
+    cpu = {
+      stat = "cpu_usage";
+      visualization = "none"; # graph, none
+      show_value = true;
+    };
+    ram = {
+      visualization = "none";
+      show_value = true;
+    };
+    sysmon = {
+      stat = "disk_used";
+      visualization = "none";
+      show_value = true;
+    };
+  };
+
+  shell = {
+    panel = {
+      session_placement = "attached"; # floating, attached
+    };
+  };
 }

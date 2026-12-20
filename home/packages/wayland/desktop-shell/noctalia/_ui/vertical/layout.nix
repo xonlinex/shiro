@@ -160,12 +160,7 @@
 
   shell = {
     panel = {
-      launcher_placement = "floating";
-      launcher_position = "center";
       session_placement = "floating"; # floating, attached
-      session_position = "top_center";
-      wallpaper_placement = "floating";
-      wallpaper_position = "bottom_center";
     };
   };
 }
