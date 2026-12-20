@@ -2,7 +2,7 @@
 
 {
   _module.args.vars = {
-
+    layout = "vertical"; # horizontal | vertical
     username = config.home.username;
     home-path = config.home.homeDirectory;
     profile-directory = config.home.profileDirectory;

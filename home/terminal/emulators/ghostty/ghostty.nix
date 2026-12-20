@@ -14,8 +14,8 @@
       font-size = "17";
 
       # Window
-      window-padding-x = "20";
-      window-padding-y = "20";
+      window-padding-x = "15";
+      window-padding-y = "15";
       background-opacity = "0.9";
 
       # UI

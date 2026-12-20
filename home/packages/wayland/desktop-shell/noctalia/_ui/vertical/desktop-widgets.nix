@@ -27,7 +27,7 @@
           color = "secondary";
           font_family = vars.desktop-font;
           format = "{:%H}";
-          shadow = true;
+          shadow = false;
         };
       };
 
@@ -46,7 +46,7 @@
           color = "on_surface";
           font_family = vars.desktop-font;
           format = "{:%M}";
-          shadow = true;
+          shadow = false;
         };
       };
 
@@ -64,7 +64,7 @@
           color = "on_surface";
           font_family = "Inter";
           format = "{:%A}";
-          shadow = true;
+          shadow = false;
         };
       };
       "desktop-widget-0000000000000004" = {
@@ -72,7 +72,7 @@
         box_width = 120.0;
         cx = 195.0;
         cy = 175.0;
-        output = "HDMI-A-2";
+        output = vars.monitor;
         placement_height = 1440.0;
         placement_width = 2560.0;
         type = "clock";
@@ -82,6 +82,7 @@
           color = "outline_variant";
           font_family = "Inter";
           format = "{:%d %B}";
+          shadow = false;
         };
       };
     };

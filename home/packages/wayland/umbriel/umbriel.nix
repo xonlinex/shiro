@@ -22,6 +22,7 @@
 
       colors = {
         backdrop = "#000000";
+        shadow = "#00000045";
         border = {
           focused = "#F7DCDE39";
           unfocused = "#A58A8D30";
@@ -44,9 +45,9 @@
         };
         shadow = {
           enabled = false;
-          softness = 30;
+          softness = 14;
           offset_x = 0;
-          offset_y = 0;
+          offset_y = 3;
         };
         title_bar = {
           mode = "off"; # on, off, forced
@@ -150,6 +151,10 @@
           repeat = false;
         };
         "Mod+Shift+C" = "window-center";
+        "Mod+Shift+Space" = {
+          action = "window-focus-switch-floating";
+          repeat = false;
+        };
 
         # General
         "Mod+Tab" = "workspace-focus-last";
@@ -303,6 +308,10 @@
             y = 0;
             anchor = "center";
           };
+        }
+        {
+          match.is_floating = true;
+          shadow = true;
         }
       ];
 

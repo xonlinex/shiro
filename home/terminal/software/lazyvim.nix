@@ -49,6 +49,10 @@
             "akinsho/bufferline.nvim",
             enabled = false,
           },
+          {
+            "folke/ts-comments.nvim",
+            enabled = false,
+          },
         }
       '';
       # lualine = ''
@@ -273,6 +277,19 @@
               },
             },
           },
+        }
+      '';
+      lint = ''
+        return {
+          "mfussenegger/nvim-lint",
+          init = function()
+            vim.api.nvim_create_autocmd({ "TextChanged", "InsertLeave" }, {
+              pattern = "*.nix",
+              callback = function()
+                require("lint").try_lint()
+              end,
+            })
+          end,
         }
       '';
     };
