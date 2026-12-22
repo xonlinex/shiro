@@ -50,11 +50,12 @@
           offset_y = 3;
         };
         title_bar = {
-          mode = "off"; # on, off, forced
+          mode = "on"; # on, off, forced
           height = 35;
           font = "SF Pro Display 11";
           title_align = "center";
           button_size = 14;
+          button_corner_radius = 100;
         };
       };
 
@@ -77,7 +78,7 @@
           sensitivity = 0.0;
         };
         focus = {
-          follows_mouse = "sloppy";
+          follows_mouse = "off"; # off | sloppy | always
           follows_mouse_max_scroll = 0.5;
           hover_raises = true;
           hover_raise_delay_ms = 0;
@@ -227,7 +228,7 @@
 
       # LAYOUT
       layout = {
-        mode = "scrolling"; # "scrolling", "dwindle", "master", or "stacking"
+        mode = "stacking"; # "scrolling", "dwindle", "master", or "stacking"
         extent_presets = [
           0.333
           0.5

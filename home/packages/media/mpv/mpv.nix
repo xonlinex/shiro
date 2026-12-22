@@ -18,7 +18,8 @@
 
     config = {
       keep-open = "no";
-      idle = "no";
+      idle = "once";
+      force-window = "yes";
       border-background = "blur";
 
       # Image quality

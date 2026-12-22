@@ -16,7 +16,7 @@
       # Window
       window-padding-x = "15";
       window-padding-y = "15";
-      background-opacity = "0.9";
+      background-opacity = "1.0";
 
       # UI
       # theme = "dark:Kanso Zen,light:Kanso Pearl";

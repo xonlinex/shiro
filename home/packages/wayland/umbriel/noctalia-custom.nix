@@ -57,6 +57,9 @@
       "Mod+Shift+S" = "spawn noctalia msg screenshot-region";
       "Mod+Ctrl+S" = "spawn noctalia msg annotate";
       "Mod+Alt+S" = "spawn noctalia msg screenshot-fullscreen pick";
+
+      # Widgets Desktop
+      "Mod+Shift+D" = "spawn noctalia msg desktop-widgets-toggle";
     };
 
     # Layers
@@ -64,7 +67,7 @@
       {
         match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$";
         blur = true;
-        blur_ignore_alpha = 0.5;
+        blur_ignore_alpha = 0.4;
         blur_popups = true;
       }
       {

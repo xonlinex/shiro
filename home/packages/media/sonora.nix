@@ -7,8 +7,8 @@
     settings = {
       general = {
         font = "SF Pro Display";
-        close_to_tray = false;
-        tray_icon = false;
+        close_to_tray = true;
+        tray_icon = true;
       };
 
       library = {

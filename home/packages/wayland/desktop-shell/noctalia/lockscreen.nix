@@ -62,7 +62,7 @@
               background_opacity = vars.opacity;
               background_radius = vars.rounding;
               center_password_text = true;
-              input_radius = 10.0;
+              input_radius = vars.rounding;
               layout = "regular";
             };
           };

@@ -46,6 +46,18 @@ let
       wallpaper_changed = "~/.config/noctalia/save-wallpaper-mode.sh";
       theme_mode_changed = "~/.config/noctalia/wallpaper-sync.sh";
     };
+    dock = {
+      enabled = true;
+      background_opacity = vars.opacity;
+      inactive_opacity = 0.9;
+      inactive_scale = 1.0;
+      item_spacing = 6;
+      launcher_position = "start";
+      magnification_scale = 1.5;
+      margin_edge = 5;
+      radius = 10;
+      show_dots = true;
+    };
 
     location = {
       auto_locate = true;
@@ -76,7 +88,7 @@ let
     shell = {
       app_icon_color = "secondary";
       avatar_path = vars.pfp;
-      # corner_radius_scale = 0.5;
+      corner_radius_scale = 0.5;
       font_family = "SF Pro Display";
       show_close_buttons = true;
 
