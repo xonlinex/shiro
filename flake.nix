@@ -17,10 +17,6 @@
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
     };
-    dms = {
-      url = "github:duxlabs-dev/dux-shell/stable"; # no uses la rama master, puede fallar
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
       inputs = {
