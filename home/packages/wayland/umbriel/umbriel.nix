@@ -50,12 +50,12 @@
           offset_y = 3;
         };
         title_bar = {
-          mode = "on"; # on, off, forced
+          mode = "off"; # on, off, forced
           height = 35;
           font = "SF Pro Display 11";
           title_align = "center";
           button_size = 14;
-          button_corner_radius = 100;
+          # button_corner_radius = 100;
         };
       };
 
@@ -228,7 +228,7 @@
 
       # LAYOUT
       layout = {
-        mode = "stacking"; # "scrolling", "dwindle", "master", or "stacking"
+        mode = "scrolling"; # "scrolling", "dwindle", "master", or "stacking"
         extent_presets = [
           0.333
           0.5
