@@ -8,7 +8,7 @@
     profile-directory = config.home.profileDirectory;
     config-path = config.xdg.configHome;
     rounding = 20;
-    opacity = 1.0;
+    opacity = 0.9;
     capsule-opacity = 0.1;
     shadow-status = false;
 
