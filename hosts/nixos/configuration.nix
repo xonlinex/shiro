@@ -7,7 +7,7 @@
 {
   imports = [
     ./hardware-configuration.nix
-    ./displaymanager.nix
+    ./noctalia-greeter.nix
     inputs.umbriel.nixosModules.default
   ];
 
@@ -16,7 +16,7 @@
 
     loader = {
       efi.canTouchEfiVariables = true;
-      timeout = 10;
+      timeout = 5;
 
       systemd-boot = {
         enable = true;
