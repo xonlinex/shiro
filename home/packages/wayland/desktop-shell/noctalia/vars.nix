@@ -18,7 +18,9 @@
     # Umbriel outputs
     monitor = "HDMI-A-2";
 
-    # Path image profile
-    pfp = "${config.home.homeDirectory}/Pictures/furina-rounded.png";
+    pfp = "${config.xdg.configHome}/noctalia/shiro/images/pfp.jpeg";
+    pfp-rounded = "${config.xdg.configHome}/noctalia/shiro/images/pfp-rounded.png";
+    nix-logo = "${config.xdg.configHome}/noctalia/shiro/images/NixOS.svg";
+    wall = "${config.xdg.configHome}/noctalia/shiro/images/wall.png";
   };
 }

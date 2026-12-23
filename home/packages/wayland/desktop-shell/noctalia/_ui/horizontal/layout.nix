@@ -139,6 +139,14 @@
   };
 
   widget = {
+    launcher = {
+      color = "primary";
+      glyph = "rocket";
+      custom_image = vars.nix-logo;
+      custom_image_colorize = true;
+      scale = 1.5;
+      capsule_padding = 5;
+    };
     active_window = {
       display = "text_only";
       max_length = 300;
@@ -163,6 +171,8 @@
   shell = {
     panel = {
       session_placement = "attached"; # floating, attached
+      wallpaper_placement = "attached";
+      wallpaper_position = "top_center";
     };
   };
 }

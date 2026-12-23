@@ -43,20 +43,23 @@ let
     };
 
     hooks = {
-      wallpaper_changed = "~/.config/noctalia/save-wallpaper-mode.sh";
-      theme_mode_changed = "~/.config/noctalia/wallpaper-sync.sh";
+      wallpaper_changed = "~/.config/noctalia/shiro/hooks/save-wallpaper-mode.sh";
+      theme_mode_changed = "~/.config/noctalia/shiro/hooks/wallpaper-sync.sh";
     };
     dock = {
       enabled = true;
-      background_opacity = vars.opacity;
-      inactive_opacity = 0.9;
+      background_opacity = 0.6;
+      inactive_opacity = 1.0;
       inactive_scale = 1.0;
-      item_spacing = 6;
+      item_spacing = 5;
+      launcher_custom_image = vars.nix-logo;
+      launcher_custom_image_colorize = true;
       launcher_position = "start";
       magnification_scale = 1.5;
       margin_edge = 5;
       radius = 10;
       show_dots = true;
+      shadow = vars.shadow-status;
     };
 
     location = {
@@ -144,6 +147,7 @@ let
     };
 
     wallpaper = {
+      default.path = vars.wall;
       directory = "${vars.home-path}/Pictures/Wallpapers";
       transition = [
         "disc"
@@ -167,12 +171,8 @@ let
         capsule_padding = 2;
         capsule_fill = "primary";
         capsule_radius = vars.rounding / 2;
-        custom_image = vars.pfp;
+        custom_image = vars.pfp-rounded;
         scale = 1.8;
-      };
-      launcher = {
-        color = "primary";
-        glyph = "rocket";
       };
       media = {
         circular_album_art = true;
@@ -210,6 +210,9 @@ in
     # custom theme
     ./themes/ember.nix
   ];
+
+  # Copy assets/ del repo a $HOME/.config/noctalia/shiro/
+  xdg.configFile."noctalia/shiro/images".source = ../../../../../assets;
 
   programs.noctalia = {
     enable = true;

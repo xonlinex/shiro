@@ -54,7 +54,7 @@
       "desktop-widget-0000000000000003" = {
         box_height = 20.0;
         box_width = 120.0;
-        cx = 185.0;
+        cx = 210.0;
         cy = 150.0;
         output = vars.monitor;
         placement_height = 1440.0;
@@ -70,7 +70,7 @@
       };
       "desktop-widget-0000000000000004" = {
         box_height = 20.0;
-        box_width = 120.0;
+        box_width = 90.0;
         cx = 210.0;
         cy = 171.0;
         output = vars.monitor;
