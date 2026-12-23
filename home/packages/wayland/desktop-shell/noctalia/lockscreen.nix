@@ -98,7 +98,7 @@
             type = "sticker";
             settings = {
               background_opacity = 0.0;
-              image_path = vars.pfp;
+              image_path = vars.pfp-rounded;
             };
           };
 
