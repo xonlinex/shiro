@@ -89,10 +89,16 @@ let
     };
 
     shell = {
+      # Noctalia-Greeter
+      greeter_sync = {
+        auto_sync = true;
+      };
+
       app_icon_color = "secondary";
       avatar_path = vars.pfp;
       corner_radius_scale = 0.5;
       font_family = "SF Pro Display";
+      password_style = "random";
       show_close_buttons = true;
 
       launcher = {
@@ -110,7 +116,7 @@ let
         session_position = "top_center";
         open_near_click_control_center = true;
         shadow = vars.shadow-status;
-        transparency_mode = "soft"; # glass, solid, soft
+        transparency_mode = "glass"; # glass, solid, soft
       };
       screen_corners = {
         enabled = true;
