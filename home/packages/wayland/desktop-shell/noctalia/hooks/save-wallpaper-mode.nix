@@ -1,10 +1,5 @@
 {
-  pkgs,
-  config,
-  ...
-}:
-{
-  home.file.".config/noctalia/save-wallpaper-mode.sh" = {
+  home.file.".config/noctalia/shiro/hooks/save-wallpaper-mode.sh" = {
     executable = true;
     text = ''
       #!/usr/bin/env bash

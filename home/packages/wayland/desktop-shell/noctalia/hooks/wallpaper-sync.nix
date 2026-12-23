@@ -1,10 +1,17 @@
+{ config, lib, ... }:
+let
+  noctaliaDir = "${config.xdg.configHome}/noctalia";
+  defaultDarkWallpaper = "${noctaliaDir}/shiro/images/wall.png";
+  defaultLightWallpaper = "${noctaliaDir}/shiro/images/wall.png";
+in
 {
-  pkgs,
-  config,
-  ...
-}:
-{
-  home.file.".config/noctalia/wallpaper-sync.sh" = {
+  home.activation.initNoctaliaWallpaperFiles = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+    mkdir -p "${noctaliaDir}"
+    [ -e "${noctaliaDir}/dark-wallpaper" ]  || printf '%s\n' "${defaultDarkWallpaper}"  > "${noctaliaDir}/dark-wallpaper"
+    [ -e "${noctaliaDir}/light-wallpaper" ] || printf '%s\n' "${defaultLightWallpaper}" > "${noctaliaDir}/light-wallpaper"
+  '';
+
+  home.file.".config/noctalia/shiro/hooks/wallpaper-sync.sh" = {
     executable = true;
     text = ''
       #!/usr/bin/env bash
