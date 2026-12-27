@@ -263,7 +263,7 @@
           {
             "LazyVim/LazyVim",
             opts = {
-              colorscheme = "gruvbox",
+              colorscheme = "ember-auto",
             },
           },
         }
