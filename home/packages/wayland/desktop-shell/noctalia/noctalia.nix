@@ -43,8 +43,8 @@ let
     };
 
     hooks = {
-      wallpaper_changed = "~/.config/noctalia/shiro/hooks/save-wallpaper-mode.sh";
-      theme_mode_changed = "~/.config/noctalia/shiro/hooks/wallpaper-sync.sh";
+      wallpaper_changed = "${vars.home-path}/.config/noctalia/shiro/hooks/on_wallpaper_changed.sh";
+      theme_mode_changed = "${vars.home-path}/.config/noctalia/shiro/hooks/on_theme_mode_changed.sh";
     };
     dock = {
       enabled = true;

@@ -335,7 +335,6 @@
         "noctalia": "noctalia",
         "noctalia-greeter": "noctalia-greeter",
         "qylock": "qylock",
-        "skwd-wall": "skwd-wall",
         "sonora": "sonora",
         "umbriel": "umbriel",
         "zen-browser": "zen-browser"
@@ -359,27 +358,6 @@
       "original": {
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "type": "github"
-      }
-    },
-    "skwd-wall": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1792102657,
-        "narHash": "sha256-iXWuCKOidcaAEg6sbnJRGrNfEPjNkcDYmoiW+YJZ74g=",
-        "owner": "liixini",
-        "repo": "skwd-wall",
-        "rev": "3f80b1922aa6674065970dc6b78fc948960e84d5",
-        "type": "github"
-      },
-      "original": {
-        "owner": "liixini",
-        "ref": "nix",
-        "repo": "skwd-wall",
         "type": "github"
       }
     },

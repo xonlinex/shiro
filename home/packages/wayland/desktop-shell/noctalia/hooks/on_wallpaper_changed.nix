@@ -1,3 +1,4 @@
+# Save wallpaper mode
 {
   home.file.".config/noctalia/shiro/hooks/save-wallpaper-mode.sh" = {
     executable = true;

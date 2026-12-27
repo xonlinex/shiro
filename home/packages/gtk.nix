@@ -44,7 +44,7 @@
       size = 12;
     };
     iconTheme = {
-      name = "Colloid";
+      name = "MacOS-Like-Light";
       package = pkgs.colloid-icon-theme;
     };
     # iconTheme = {
