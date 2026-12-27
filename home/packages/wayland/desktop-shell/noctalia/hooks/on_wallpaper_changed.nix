@@ -1,6 +1,6 @@
 # Save wallpaper mode
 {
-  home.file.".config/noctalia/shiro/hooks/save-wallpaper-mode.sh" = {
+  home.file.".config/noctalia/shiro/hooks/on_wallpaper_changed.sh" = {
     executable = true;
     text = ''
       #!/usr/bin/env bash
