@@ -1,9 +1,13 @@
 { pkgs, ... }:
 
 let
+  # Gruvbox
+  main = "#98971a";
+  muted = "#928374";
+
   # TokyoNihgt
-  main = "#bb9af7";
-  muted = "#414868";
+  # main = "#bb9af7";
+  # muted = "#414868";
 
   # Ember
   # main = "#e08060";

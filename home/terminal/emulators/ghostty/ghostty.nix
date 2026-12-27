@@ -16,19 +16,19 @@
       # Window
       window-padding-x = "20";
       window-padding-y = "20";
-      background-opacity = "0.9";
+      background-opacity = "0.8";
 
       # UI
       # theme = "dark:Kanso Zen,light:Kanso Pearl";
       # theme = "dark:Kanagawa Dragon,light:Kanagawa Lotus";
       # theme = "dark:Catppuccin Mocha,light:Catppuccin Latte";
       # theme = "dark:tokyonight-night, light:TokyoNight Day";
-      # theme = "dark:Gruvbox Dark, light:Gruvbox Light";
+      theme = "dark:Gruvbox Dark, light:Gruvbox Light";
       # theme = "dark:Rose Pine,light:Rose Pine Dawn";
       # theme = "dark:evergarden-winter, light:evergarden-summer";
       # theme = "Jellybeans";
       # theme = "dark:sora, light:TokyoNight Day";
-      theme = "dark:tokyonight-night, light:TokyoNight Day";
+      # theme = "dark:tokyonight-night, light:TokyoNight Day";
       # theme = "luna";
       # theme = "cendre";
       # theme = "dark:ember, light:ember-light";

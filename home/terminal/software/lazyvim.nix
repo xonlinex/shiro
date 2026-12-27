@@ -55,63 +55,53 @@
           },
         }
       '';
-      # lualine = ''
-      #   return {
-      #     {
-      #       "nvim-lualine/lualine.nvim",
-      #       opts = function(_, opts)
-      #         -- Separadores internos
-      #         opts.options.component_separators = {
-      #           left = "›",
-      #           right = "‹",
-      #         }
-      #
-      #         -- Separadores entre secciones
-      #         opts.options.section_separators = {
-      #           left = "",
-      #           right = "",
-      #         }
-      #
-      #         -- Extremo redondeado izquierdo
-      #         opts.sections.lualine_a[1] = {
-      #           opts.sections.lualine_a[1],
-      #           separator = {
-      #             left = "",
-      #           },
-      #         }
-      #
-      #         -- LSP en lugar del reloj
-      #         opts.sections.lualine_z = {
-      #           {
-      #             function()
-      #               local clients = vim.lsp.get_clients({
-      #                 bufnr = vim.api.nvim_get_current_buf(),
-      #               })
-      #
-      #               if #clients == 0 then
-      #                 return "LSP unavailable"
-      #               end
-      #
-      #               local names = {}
-      #
-      #               for _, client in ipairs(clients) do
-      #                 table.insert(names, client.name)
-      #               end
-      #
-      #               table.sort(names)
-      #
-      #               return "LSP ~ " .. table.concat(names, ", ")
-      #             end,
-      #             icon = "",
-      #             separator = {
-      #               right = "",
-      #             },
-      #           },
-      #         }
-      #       end,
-      #     },
-      #   }
-      # '';
+      lualine = ''
+        return {
+          "nvim-lualine/lualine.nvim",
+          opts = function(_, opts)
+            local theme = require("lualine.themes.gruvbox")
+
+            -- Fondo transparente en cada modo
+            for _, mode in pairs(theme) do
+              if mode.c then
+                mode.c.bg = "NONE"
+              end
+              -- opcional: también la sección b (rama de git, diff)
+              -- if mode.b then mode.b.bg = "NONE" end
+            end
+
+            opts.options = opts.options or {}
+            opts.options.theme = theme
+
+            -- LSP en lugar del reloj
+            opts.sections = opts.sections or {}
+            opts.sections.lualine_z = {
+              {
+                function()
+                  local clients = vim.lsp.get_clients({
+                    bufnr = vim.api.nvim_get_current_buf(),
+                  })
+
+                  if #clients == 0 then
+                    return "LSP unavailable"
+                  end
+
+                  local names = {}
+
+                  for _, client in ipairs(clients) do
+                    table.insert(names, client.name)
+                  end
+
+                  table.sort(names)
+
+                  return "LSP ~ " .. table.concat(names, ", ")
+                end,
+                icon = "",
+              },
+            }
+          end,
+        }
+      '';
       tmux-navigator = ''
         return {
           "alexghergh/nvim-tmux-navigation",
@@ -251,9 +241,29 @@
             },
           },
           {
+            "Aejkatappaja/cendre",
+            lazy = false,
+            priority = 1000,
+            config = function()
+              require("cendre").setup({
+                background = "hard", -- "hard" | "medium" | "soft"
+                transparent = true;
+                italic_virtual_text = false,
+              })
+            end,
+          },
+          {
+            "ellisonleao/gruvbox.nvim",
+            priority = 1000 ,
+            config = true,
+            opts = {
+              transparent_mode = true,
+            }
+          },
+          {
             "LazyVim/LazyVim",
             opts = {
-              colorscheme = "tokyonight",
+              colorscheme = "gruvbox",
             },
           },
         }
