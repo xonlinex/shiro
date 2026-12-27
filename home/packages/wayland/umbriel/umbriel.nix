@@ -39,8 +39,8 @@
           enabled = true;
           client_requests = false;
           optimized = false;
-          passes = 3;
-          noise = 0.03;
+          passes = 4;
+          noise = 0.04;
           saturation = 1.0;
         };
         shadow = {

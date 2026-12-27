@@ -40,6 +40,7 @@
       shadow = vars.shadow-status;
       dead_zone.actions = {
         left = "exec umbriel msg window-focus-left";
+        right = "none";
         scroll_down = "exec umbriel msg workspace-next";
         scroll_up = "exec umbriel msg workspace-previous";
       };
@@ -59,6 +60,7 @@
       shadow = vars.shadow-status;
       dead_zone.actions = {
         left = "exec umbriel msg window-focus-right";
+        right = "none";
         scroll_down = "exec umbriel msg workspace-next";
         scroll_up = "exec umbriel msg workspace-previous";
       };
