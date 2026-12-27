@@ -2,16 +2,16 @@
 
 let
   # Gruvbox
-  main = "#98971a";
-  muted = "#928374";
+  # main = "#98971a";
+  # muted = "#928374";
 
   # TokyoNihgt
   # main = "#bb9af7";
   # muted = "#414868";
 
   # Ember
-  # main = "#e08060";
-  # muted = "#73665b";
+  main = "#e08060";
+  muted = "#73665b";
 
   floatTerm = pkgs.writeShellScript "tmux-float" ''
     session="$1"
