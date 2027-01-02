@@ -11,10 +11,6 @@
         tray_icon = true;
       };
 
-      library = {
-        folders = [ "${config.home.homeDirectory}/Music" ];
-      };
-
       window = {
         transparent = false;
         transparency = 0.1;
