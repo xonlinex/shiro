@@ -1,23 +1,15 @@
 { pkgs, ... }:
 
 let
-  # Gruvbox
-  # main = "#98971a";
-  # muted = "#928374";
-
-  # TokyoNihgt
-  # main = "#bb9af7";
-  # muted = "#414868";
-
   # Ember
   main = "#e08060";
-  muted = "#73665b";
+  muted = "#d8d0c0";
 
   floatTerm = pkgs.writeShellScript "tmux-float" ''
     session="$1"
     dir="$2"
-    exec tmux display-popup -E -b rounded -w 80% -h 80% -d "$dir" \
-    "tmux new-session -A -s '$session-float' -c '$dir'"
+    exec tmux display-popup -E -b rounded -w 70% -h 90% -d "$dir" \
+      "tmux new-session -A -s '$session-float' -c '$dir'"
   '';
   # floatTerm = pkgs.writeShellScript "tmux-float" ''
   #   session="$1"
@@ -33,6 +25,7 @@ in
     terminal = "tmux-256color";
     mouse = true;
     keyMode = "vi";
+    escapeTime = 0;
 
     # Plugins con NIX
     plugins = with pkgs.tmuxPlugins; [

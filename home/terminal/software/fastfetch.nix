@@ -36,8 +36,8 @@
           keyColor = "red";
         }
         {
-          type =  "kernel";
-          key =  "  Kernel  ";
+          type = "kernel";
+          key = "  Kernel  ";
           format = "{2}";
           keyColor = "red";
         }
@@ -74,7 +74,7 @@
         #   key = "󱫐  Uptime  ";
         #   keyColor = "red";
         # }
-        "break"
+        # "break"
         # {
         #   type = "colors";
         #   paddingLeft = 0;

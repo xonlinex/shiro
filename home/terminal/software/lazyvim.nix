@@ -25,12 +25,17 @@
 
       # Xml
       lemminx
+
       # Python
       pyright
       ruff
     ];
 
     config = {
+      options = ''
+        -- Terminal cursor style
+        vim.opt.guicursor = "n-v-c-sm:block,i-ci-ve:ver25-blinkwait1-blinkoff500-blinkon500,r-cr-o:hor20-blinkwait1-blinkoff500-blinkon500"
+      '';
       keymaps = ''
         -- Tmux Navigation
         local nvim_tmux_nav = require("nvim-tmux-navigation")
@@ -53,27 +58,17 @@
             "folke/ts-comments.nvim",
             enabled = false,
           },
+          {
+            "folke/flash.nvim",
+            enabled = false,
+          },
         }
       '';
       lualine = ''
         return {
           "nvim-lualine/lualine.nvim",
           opts = function(_, opts)
-            local theme = require("lualine.themes.gruvbox")
-
-            -- Fondo transparente en cada modo
-            for _, mode in pairs(theme) do
-              if mode.c then
-                mode.c.bg = "NONE"
-              end
-              -- opcional: también la sección b (rama de git, diff)
-              -- if mode.b then mode.b.bg = "NONE" end
-            end
-
-            opts.options = opts.options or {}
-            opts.options.theme = theme
-
-            -- LSP en lugar del reloj
+            -- Show LSP
             opts.sections = opts.sections or {}
             opts.sections.lualine_z = {
               {
@@ -278,8 +273,8 @@
                   ["nil"] = {
                     nix = {
                       flake = {
-                        autoArchive = true,
-                        autoEvalInputs = true,
+                        autoArchive = false,
+                        autoEvalInputs = false,
                       },
                     },
                   },

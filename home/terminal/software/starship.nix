@@ -7,75 +7,51 @@
     enableZshIntegration = true;
 
     settings = {
-      add_newline = false;
-      # scan_timeout = 5;
-      # command_timeout = 500;
+      add_newline = true;
 
       format = ''
-        $directory$git_branch$git_status$nix_shell$cmd_duration
+        $status$hostname[:: ](bold yellow)$directory$git_branch$git_status$python$nix_shell$cmd_duration
         $character'';
 
-      # status = {
-      #   disabled = false;
-      #   format = "[$symbol](bold $style) ";
-      #   symbol = "│";
-      #   success_symbol = "[│](bold white)";
-      #   style = "red";
-      #   map_symbol = false;
-      #   recognize_signal_code = false;
-      #   pipestatus = false;
-      # };
-      os = {
-        format = "[$symbol ](blue)";
+      status = {
         disabled = false;
-        symbols = {
-          Arch = "󰣇";
-          NixOS = "󱄅";
-          Windows = "";
-        };
-      };
-
-      character = {
-        # format = ''[╰─$symbol](8) '';
-        success_symbol = "[](green)";
-        error_symbol = "[](red)";
-        vicmd_symbol = "[V](green bold)";
-        vimcmd_replace_one_symbol = "[R](red bold)";
-        vimcmd_visual_symbol = "[V](yellow bold)";
-      };
-
-      jobs.disabled = true;
-
-      username = {
-        format = "[$user]($style)@";
-        style_user = "bold blue";
-        show_always = true;
+        format = "[$symbol ]($style)";
+        symbol = "┃";
+        success_symbol = "[┃](bold yellow)";
+        style = "bold red";
+        map_symbol = false;
       };
 
       hostname = {
         format = "[$hostname]($style) ";
-        style = "bold blue";
+        style = "bold white";
         ssh_only = false;
       };
 
       directory = {
-        format = "[$path]($style) ";
-        style = "bold yellow";
+        format = "[󰝰 $path]($style) ";
+        style = "bold green";
         truncation_length = 1;
         truncation_symbol = "";
         home_symbol = "~";
-        # repo_root_format = "[$repo_root]($repo_root_style)";
-        # repo_root_style = "bold white";
+      };
+
+      character = {
+        success_symbol = "[┃](bold yellow) [»](bold green)";
+        error_symbol = "[┃](bold red) [»](bold red)";
+        vicmd_symbol = "[┃](bold yellow) [V](bold green)";
+        vimcmd_replace_one_symbol = "[┃](bold yellow) [R](bold red)";
+        vimcmd_visual_symbol = "[┃](bold yellow) [V](bold yellow)";
       };
 
       git_branch = {
-        format = "[on ](white)[ $branch]($style)";
-        style = "green";
-        symbol = "";
+        format = "[$symbol$branch]($style) ";
+        style = "cyan";
+        symbol = " ";
       };
 
       git_status = {
-        format = " ([\\[$all_status$ahead_behind\\]]($style)) ";
+        format = "([\\[$all_status$ahead_behind\\]]($style) )";
         style = "red";
         conflicted = "=";
         ahead = "↑";
@@ -90,8 +66,14 @@
         deleted = "x";
       };
 
+      python = {
+        symbol = " ";
+        format = "[($symbol\\($virtualenv\\) )]($style)";
+        style = "bold yellow";
+      };
+
       cmd_duration = {
-        format = "[took ](white)[$duration]($style)";
+        format = "[ $duration]($style) ";
         style = "yellow";
         min_time = 2000;
         show_milliseconds = true;
@@ -99,14 +81,13 @@
 
       nix_shell = {
         disabled = false;
-        symbol = "󱄅";
-        format = "[via ](white)[$symbol nix \\($name\\)]($style) ";
+        symbol = "  ";
+        format = "[$symbol $name]($style) ";
         style = "bold blue";
         heuristic = false;
-      #   impure_msg = "";
-      #   pure_msg = "";
-      #   unknown_msg = "";
       };
+
+      jobs.disabled = true;
     };
   };
 }
