@@ -4,7 +4,6 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     import-tree.url = "github:vic/import-tree";
-    qylock.url = "github:Darkkal44/qylock";
     sonora.url = "github:sonorahq/sonora";
     umbriel.url = "github:noctalia-dev/umbriel";
     lazyvim.url = "github:pfassina/lazyvim-nix/v16.0.0";
@@ -46,7 +45,6 @@
       noctalia-greeter,
       zen-browser,
       firefox-addons,
-      qylock,
       umbriel,
       lazyvim,
       ...
@@ -54,15 +52,16 @@
     let
       # WARNING: verify user
       username = "xonlinex";
+      hostname = "kotori";
       system = "x86_64-linux";
       pkgs = nixpkgs.legacyPackages.${system};
     in
     {
-      nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
+      nixosConfigurations.${hostname} = nixpkgs.lib.nixosSystem {
         inherit system;
         specialArgs = { inherit inputs; };
         modules = [
-          ./hosts/nixos/configuration.nix
+          ./hosts/${hostname}/configuration.nix
           ./system/default.nix
         ];
       };
