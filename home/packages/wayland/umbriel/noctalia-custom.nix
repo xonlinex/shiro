@@ -65,13 +65,17 @@
     # Layers
     layer_rule = [
       {
-        match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$";
+        match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$";
         blur = true;
-        blur_ignore_alpha = 0.4;
+        blur_ignore_alpha = 0.3;
         blur_popups = true;
+        blur_optimized = false;
       }
       {
-        match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$";
+        match.namespace = "^noctalia-desktop-widget-label-";
+        blur = true;
+        blur_ignore_alpha = 0.1;
+        blur_popups = false;
         blur_optimized = false;
       }
       # {

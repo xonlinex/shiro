@@ -1,5 +1,7 @@
-{ inputs, ... }:
-
+{ inputs, pkgs, ... }:
+let
+  umbrielPkg = inputs.umbriel.packages.${pkgs.stdenv.hostPlatform.system}.default;
+in
 {
   imports = [ inputs.umbriel.homeModules.default ];
 
@@ -9,6 +11,9 @@
     settings = {
       # INCLUDES
       include = {
+        files = [
+          "${umbrielPkg}/share/umbriel/effects/animation/squash/effect.toml"
+        ];
         optional.files = [
           "noctalia.toml"
         ];
@@ -23,15 +28,15 @@
       colors = {
         backdrop = "#000000";
         shadow = "#00000045";
-        border = {
-          focused = "#F7DCDE39";
-          unfocused = "#A58A8D30";
-        };
+        # border = {
+        #   focused = "#F7DCDE39";
+        #   unfocused = "#A58A8D30";
+        # };
       };
 
       appearance = {
         prefer_no_csd = true;
-        border_width = 1;
+        border_width = 2;
         outer_border_width = 0;
         corner_radius = 5;
 
@@ -39,8 +44,8 @@
           enabled = true;
           client_requests = false;
           optimized = false;
-          passes = 4;
-          noise = 0.04;
+          passes = 3;
+          noise = 0.03;
           saturation = 1.0;
         };
         shadow = {
@@ -55,6 +60,7 @@
           font = "SF Pro Display 11";
           title_align = "center";
           button_size = 14;
+          button_position = "left";
           # button_corner_radius = 100;
         };
       };
@@ -204,6 +210,11 @@
           repeat = false;
         };
 
+        # Zoom
+        "Mod+Z" = "zoom-in";
+        "Mod+Shift+Z" = "zoom-out";
+        "Mod+Ctrl+Z" = "zoom-reset";
+
         # Workspaces
         "Mod+1" = "workspace-switch --index 1";
         "Mod+2" = "workspace-switch --index 2";
@@ -249,10 +260,24 @@
       };
 
       animation = {
+        enabled = true;
+
         layers = {
           enabled = true;
-          duration_ms = 200;
+          duration_ms = 180;
           curve = "easeout";
+        };
+
+        windows_resize = {
+          enabled = true;
+          curve = "spring:0.8,850";
+        };
+
+        windows_drag = {
+          physics = true;
+          stiffness = 75.0;
+          damping = 11.0;
+          coupling = 120.0;
         };
       };
 
