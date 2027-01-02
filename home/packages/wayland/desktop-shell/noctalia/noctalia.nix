@@ -47,8 +47,8 @@ let
       theme_mode_changed = "${vars.home-path}/.config/noctalia/shiro/hooks/on_theme_mode_changed.sh";
     };
     dock = {
-      enabled = true;
-      background_opacity = 0.6;
+      enabled = false;
+      background_opacity = 0.7;
       inactive_opacity = 1.0;
       inactive_scale = 1.0;
       item_spacing = 5;
@@ -56,7 +56,7 @@ let
       launcher_custom_image_colorize = true;
       launcher_position = "start";
       magnification_scale = 1.5;
-      margin_edge = 5;
+      margin_edge = 10;
       radius = 10;
       show_dots = true;
       shadow = vars.shadow-status;
@@ -132,9 +132,10 @@ let
 
     theme = {
       mode = "dark";
-      source = "wallpaper"; # custom, wallpaper
+      source = "custom"; # custom, wallpaper, community
+      # community_palette = "Rose Pine Alt";
       wallpaper_scheme = "m3-content";
-      # custom_palette = "ember";
+      custom_palette = "ember";
       templates = {
         builtin_ids = [
           "gtk3"
@@ -202,6 +203,7 @@ let
         active_pill_size = 3.0;
         capsule = true;
         capsule_padding = 12;
+        occupied_color = "primary";
         empty_color = "secondary";
         pill_scale = 0.6;
         show_labels = false;

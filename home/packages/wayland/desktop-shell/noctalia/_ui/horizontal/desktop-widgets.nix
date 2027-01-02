@@ -2,7 +2,7 @@
 
 {
   desktop_widgets = {
-    enabled = true;
+    enabled = false;
     schema_version = 2;
     widget_order = [
       "desktop-widget-0000000000000005"
@@ -94,11 +94,11 @@
         output = vars.monitor;
         placement_height = 1440.0;
         placement_width = 2560.0;
-        rotation = 0.0;
         type = "label";
 
         settings = {
-          background_opacity = 0.6;
+          background_color = "primary";
+          background_opacity = 0.15;
           background_radius = 5;
           title = "";
         };

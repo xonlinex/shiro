@@ -15,8 +15,7 @@
       end = [ ];
       margin_ends = 0;
       position = "bottom";
-      radius_bottom_left = 0;
-      radius_bottom_right = 0;
+      radius = 0;
       start = [ ];
       thickness = 12;
       shadow = vars.shadow-status;
@@ -33,8 +32,9 @@
       end = [ ];
       margin_ends = 0;
       position = "left";
-      radius_bottom_left = 0;
-      radius_top_left = 0;
+      radius = 0;
+      radius_bottom_right = vars.rounding;
+      radius_top_right = vars.rounding;
       start = [ ];
       thickness = 12;
       shadow = vars.shadow-status;
@@ -53,8 +53,9 @@
       end = [ ];
       margin_ends = 0;
       position = "right";
-      radius_bottom_right = 0;
-      radius_top_right = 0;
+      radius = 0;
+      radius_bottom_left = vars.rounding;
+      radius_top_left = vars.rounding;
       start = [ ];
       thickness = 12;
       shadow = vars.shadow-status;
@@ -81,9 +82,7 @@
       margin_ends = 0;
       padding = 15.0;
       position = "top";
-      radius = vars.rounding;
-      radius_top_left = 0;
-      radius_top_right = 0;
+      radius = 0;
       shadow = vars.shadow-status;
       widget_spacing = 5.0;
       start = [
